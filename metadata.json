@@ -1,0 +1,6 @@
+{
+  "name": "Nuvique — Digital Experience Agency",
+  "description": "Nuvique is a digital experience agency crafting interactive WebGL spatial interfaces, brand architectures, and flagship digital products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
